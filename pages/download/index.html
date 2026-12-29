@@ -19,7 +19,7 @@
     </style>
     <script>
         const audio = new Audio('any.mp3');
-        window.addEventListener('click', function() {
+        document.querySelectorAll('button').addEventListener('click', function() {
             audio.loop = true;
             audio.play();
         });
