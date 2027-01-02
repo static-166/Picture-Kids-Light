@@ -18,13 +18,24 @@
         }
     </style>
     <script>
-        window.addEventListener('DOMContentLoaded', function() {
-            const audio = new Audio('any.mp3');
-            document.querySelectorAll('a').addEventListener('click', function() {
-                audio.loop = true;
-                audio.play();
+        window.addEventListener('DOMContentLoaded', () => {
+      const audio = new Audio('../any.mp3');
+      audio.loop = true;
+      document.querySelectorAll('a').forEach((link) => {
+        link.addEventListener('click', (e) => {
+          const isExternalOrNav =
+            link.href && !link.href.startsWith('#') && link.target !== '_blank';
+          if (isExternalOrNav) {
+            e.preventDefault();
+            audio.play().catch(() => {}).finally(() => {
+              window.location.href = link.href;
             });
+          } else {
+            audio.play().catch(() => {});
+          }
         });
+      });
+    });
     </script>
 </head>
 <body>
