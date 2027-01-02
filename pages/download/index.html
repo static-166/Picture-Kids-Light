@@ -1,53 +1,6 @@
 <!DOCTYPE html>
 <html lang="ja" dir="ltr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Picture-Kids-Light ダウンロード</title>
-    <link rel="shortcut icon" href="../app.ico" type="image/x-icon">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@100..900&display=swap" rel="stylesheet">
-    <style>
-        body {
-            background-color: #1458b3;
-            font-family: 'Noto Sans JP', "ＭＳ Ｐゴシック", "MS PGothic", sans-serif;
-        }
-        h1 {
-            padding: 10px:
-        }
-    </style>
-    <script>
-        window.addEventListener('DOMContentLoaded', () => {
-      const audio = new Audio('../any.mp3');
-      audio.loop = true;
-      document.querySelectorAll('a').forEach((link) => {
-        link.addEventListener('click', (e) => {
-          const isExternalOrNav =
-            link.href && !link.href.startsWith('#') && link.target !== '_blank';
-          if (isExternalOrNav) {
-            e.preventDefault();
-            audio.play().catch(() => {}).finally(() => {
-              window.location.href = link.href;
-            });
-          } else {
-            audio.play().catch(() => {});
-          }
-        });
-      });
-    });
-    </script>
-</head>
-<body>
-    <h1>Picture-Kids-Light ダウンロード</h1>
-    <a href="https://github.com/static-166/Picture-Kids-Light/releases/download/release/Picture-Kids-Light-Setup.exe">セットアップ</a>
-    <a href="https://github.com/static-166/Picture-Kids-Light/releases/download/release/PictureKids.7z">7zアーカイブ</a>
-    <a href="https://github.com/static-166/Picture-Kids-Light/releases/download/release/PictureKids.zip">Zipアーカイブ</a>
-</body>
-</html>
-<!DOCTYPE html>
-<html lang="ja" dir="ltr">
-<head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Picture-Kids-Light ダウンロード</title>
